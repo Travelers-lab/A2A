@@ -1,0 +1,21 @@
+# 数据集配置
+dataset:
+  #root: ["/data/private/2026/dataset/RoboCOIN/R1_Lite_open_the_food_pan", "/data/private/2026/dataset/RoboCOIN/R1_Lite_switch_on_and_off_the_central_air_conditioning"]
+  #root: ["/data/private/2026/dataset/RoboCOIN/R1_Lite_peach_storage", "/data/private/2026/dataset/RoboCOIN/R1_Lite_peach_storage"]
+  root: [
+          # "/data/share/1919650160032350208/foundation_model/datasets/lerobot_folding_shirts/random_folding_shirts_basket_0folded_xdyna_zby_20251204_compressed", 
+          # "/data/share/1919650160032350208/foundation_model/datasets/lerobot_folding_shirts/random_folding_shirts_basket_1folded_xdyna_zby_20251203_compressed", 
+          # "/data/share/1919650160032350208/foundation_model/datasets/lerobot_folding_shirts/random_folding_shirts_basket_1folded_xdyna_zp_20251204_compressed", 
+          # "/data/share/1919650160032350208/foundation_model/datasets/lerobot_folding_shirts/random_folding_shirts_basket_2folded_xdyna_zp_20251203_compressed",
+          "/home/ubuntu/Downloads/wangcj208-other-uafh/pick_place_zby_20251225_compressed",
+          "/home/ubuntu/Downloads/wangcj208-other-uafh/pick_place_zby_20251224_compressed"
+          ]
+  episodes: null
+  #video_backend: "torchcodec"
+  video_backend: "pyav"
+  training_stage: "stage2"
+
+policy:
+  chunk_size: 50
+
+

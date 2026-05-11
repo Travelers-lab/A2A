@@ -1,0 +1,32 @@
+# Config for Multi-Hypothesis Noise Network Training
+
+# Data configuration
+data:
+  train_path: "/path/to/train_noise_data"
+  val_path: "/path/to/val_noise_data"
+  target_timestep: 4  # Filter by this timestep
+  embed_dim: 1024  # Embedding dimension
+  noise_dim: 14  # Noise/action dimension
+  max_samples: null  # Optional: limit samples for debugging
+  flatten_noise: false  # Optional: flatten noise to 1D
+  return_denoised_action: false  # Optional: include denoised_action
+
+# Model configuration
+model:
+  path: "/path/to/mirro_checkpoint"
+  tokenizer_path: "/path/to/paligemma_tokenizer"
+
+# Training configuration
+training:
+  batch_size: 32
+  learning_rate: 1.0e-4
+  num_epochs: 10
+  output_dir: "./noise_net_output"
+  log_interval: 10
+  save_interval: 1
+  weight_cls: 0.1  # Weight for classification loss
+  num_workers: 4  # DataLoader num workers
+  gradient_accumulation_steps: 1  # Gradient accumulation steps
+
+# Device
+device: "cuda"
